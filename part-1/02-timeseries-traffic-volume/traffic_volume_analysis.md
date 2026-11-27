@@ -128,3 +128,16 @@ I created time-based features, removed date and high-cardinality text fields, en
 - Testing dataset: 9,636 rows and 36 columns.
 - Target column: `traffic_volume`.
 
+## Step 18: Train and Evaluate Traffic Volume Models
+
+H2O AutoML could not be used in the traffic Colab because that runtime required a missing H2O license. I therefore used FLAML AutoML for regression with a 300-second time budget and preserved the chronological train-validation structure.
+
+- Best estimator: `ExtraTreesRegressor` (`extra_tree`).
+- Mean Absolute Error (MAE): 310.212473.
+- Root Mean Squared Error (RMSE): 534.636055.
+- R² score: 0.926182.
+
+The model explains approximately 92.6% of the variation in traffic volume. The actual-versus-predicted plot shows a strong positive relationship between the observed and predicted values, with greater dispersion among lower-volume observations and some high-volume underprediction.
+
+
+

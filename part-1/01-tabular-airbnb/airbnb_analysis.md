@@ -132,3 +132,15 @@ I created date-based review features, removed identifier and high-cardinality te
 - Training dataset: 25,983 rows and 17 columns.
 - Testing dataset: 6,496 rows and 17 columns.
 - Target column: `price`.
+
+## Step 18: Train and Evaluate Airbnb Price Models
+
+I trained H2O AutoML regression models to predict Airbnb listing prices and evaluated the best model on the held-out testing dataset.
+
+- Best test model: `StackedEnsemble_AllModels_2`.
+- Mean Absolute Error (MAE): 32.997452.
+- Root Mean Squared Error (RMSE): 45.566856.
+- R² score: 0.555222.
+
+The model explains approximately 55.5% of the variation in Airbnb prices. The actual-versus-predicted plot shows that predictions are concentrated toward the middle price range and are less accurate for very high-priced listings.
+
