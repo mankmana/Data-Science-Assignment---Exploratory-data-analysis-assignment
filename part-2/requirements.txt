@@ -1,0 +1,21 @@
+# Python 3.11. AutoViML/AutoViz depend on older APIs, so these pins are required
+# (numpy>=1.25 breaks holoviews used by AutoViz; scipy>=1.12 removed scipy.interp used by AutoViML;
+#  ipython>=8.17 removed IPython.core.display.display; setuptools>=70 drops pkg_resources used by xgboost 1.6).
+autoviml==0.1.800
+autoviz==0.1.732
+numpy==1.24.4
+pandas==1.5.3
+scipy==1.11.4
+scikit-learn==1.2.2
+xgboost==1.6.2
+catboost==1.2.10
+lightgbm==4.7.0
+matplotlib==3.8.4
+seaborn==0.13.2
+statsmodels==0.14.6
+shap==0.45.1
+networkx==3.6.1
+ipython==8.16.1
+setuptools==69.5.1
+jupyter
+nbconvert
